@@ -762,6 +762,13 @@ img {
 
 }
 
+@media (max-width: 880px) {
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
+
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -807,6 +814,12 @@ img {
     flex-direction: column;
   }
 
+}
+
+@media (max-width: 729px) {
+  .site-header--home .nav-links {
+    display: none;
+  }
 }
 
 @media (max-width: 480px) {
