@@ -268,7 +268,7 @@ img {
 
 .hero-media {
   width: 600px;
-  flex-shrink: 0;
+  flex-shrink: 1;
 }
 
 .hero-image {
@@ -755,6 +755,13 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1260px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -790,6 +797,11 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .hero-media {
+    width: 100%;
+  }
+
 }
 
 @media (max-width: 480px) {
