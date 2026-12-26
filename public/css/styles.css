@@ -757,12 +757,6 @@ img {
 }
 
 
-@media (max-width: 880px) {
-  .site-header--home .container {
-    flex-wrap: wrap;
-  }
-
-}
 
 @media (max-width: 768px) {
   h1 {
@@ -800,8 +794,17 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
+
   .hero-inner {
     flex-direction: column-reverse;
+  }
+
+  .hero-text,
+  .hero-media {
+    width: 100%
   }
 
   .playbook-grid {
