@@ -253,6 +253,7 @@ img {
 
 .hero-text {
   flex: 1;
+  width: 50%;
 }
 
 .hero-text .lead {
@@ -267,7 +268,7 @@ img {
 }
 
 .hero-media {
-  width: 600px;
+  width: 50%;
   flex-shrink: 1;
 }
 
@@ -755,12 +756,6 @@ img {
   padding-top: 24px;
 }
 
-@media (max-width: 1260px) {
-  .hero-inner {
-    flex-direction: column-reverse;
-  }
-
-}
 
 @media (max-width: 880px) {
   .site-header--home .container {
@@ -805,8 +800,8 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-  .hero-media {
-    width: 100%;
+  .hero-inner {
+    flex-direction: column-reverse;
   }
 
   .playbook-grid {
@@ -818,7 +813,8 @@ img {
 
 @media (max-width: 729px) {
   .site-header--home .nav-links {
-    display: none;
+    flex-wrap: wrap;
+    justify-content: space-around;
   }
 }
 
