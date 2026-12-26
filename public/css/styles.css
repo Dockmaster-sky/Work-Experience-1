@@ -755,7 +755,7 @@ img {
   padding-top: 24px;
 }
 
-@media (max-width: 1440px) {
+@media (max-width: 1258px) {
   .hero-text {
     width: 48%;
   }
