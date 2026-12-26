@@ -253,7 +253,6 @@ img {
 
 .hero-text {
   flex: 1;
-  width: 50%;
 }
 
 .hero-text .lead {
@@ -268,7 +267,7 @@ img {
 }
 
 .hero-media {
-  width: 50%;
+  width: 600px;
   flex-shrink: 1;
 }
 
@@ -756,6 +755,16 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1440px) {
+  .hero-text {
+    width: 48%;
+  }
+
+  .hero-media {
+    width: 52%;
+  }
+
+}
 
 @media (max-width: 864px) {
   .site-header--home .container {
