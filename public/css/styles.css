@@ -1,5 +1,16 @@
 /* Calico Media marketing site */
 
+
+/* 
+@font-face {
+  font-family: 'googleInter'; 
+  src: url('../fonts/googleInter.ttf') format('.woff2');
+}
+
+body {
+  font-family: 'googleInter', sans-serif;
+} */
+
 :root {
   --ink: #1f1a17;
   --ink-soft: #5b524c;
