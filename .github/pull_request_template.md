@@ -15,3 +15,4 @@
 ## How I tested it
 
 <!-- Browsers, screen widths, DevTools measurements, anything you checked by hand. -->
+this is how i tested it
